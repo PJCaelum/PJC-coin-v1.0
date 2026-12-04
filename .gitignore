@@ -1,0 +1,25 @@
+# 私钥/账户 — 绝不外传
+*.key
+*.pem
+operator.key
+wallet*.json
+private*
+
+# 账本数据
+data/
+*.tmp
+
+# Python 环境
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
+
+# 日志
+*.log
