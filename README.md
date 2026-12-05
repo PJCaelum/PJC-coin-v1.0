@@ -29,11 +29,11 @@
 ‌
 2. 运行挖矿命令（三通道任选其一）：
 CPU 通道 (权重 1.0)：
-python miner.py --node  https://documented-thoughts-caroline-leu.trycloudflare.com --channel cpu
+python miner.py --node   https://natural-kai-strongly-gage.trycloudflare.com --channel cpu
 GPU 通道 (权重 0.8)：
-python miner.py --node  https://documented-thoughts-caroline-leu.trycloudflare.com --channel gpu
+python miner.py --node   https://natural-kai-strongly-gage.trycloudflare.com --channel gpu
 ASIC 矿机通道 (权重 0.5)：
-python miner.py --node  https://documented-thoughts-caroline-leu.trycloudflare.com --channel asic
+python miner.py --node   https://natural-kai-strongly-gage.trycloudflare.com --channel asic
 ‌💡 钱包生成与更换说明：
 第一次运行 miner.py 时，如果检测不到 wallet.json，程序会询问你是否生成新钱包（输入 y 即可）。程序会自动生成并保存 wallet.json。这个文件就是你的私钥，请务必备份！
 以后每次运行，它都会强制使用这个固定地址。如果你想换地址，请手动把新的 wallet.json 覆盖到本目录。 
@@ -49,7 +49,7 @@ python hw_transfer.py --to 朋友的地址 --amount 10
  
  
 💸 普通热钱包转账测试
-python transfer.py --node https://documented-thoughts-caroline-leu.trycloudflare.com --to 接收方地址 --amount 500
+python transfer.py --node  https://natural-kai-strongly-gage.trycloudflare.com --to 接收方地址 --amount 500
  
  
 🛡️ 安全声明
